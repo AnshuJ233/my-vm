@@ -1,0 +1,43 @@
+Microsoft Windows [Version 10.0.19045.4780]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Administrator>git --version
+git version 2.51.0.windows.1
+
+C:\Users\Administrator>git config --global user.name "AnshuJ233"
+
+C:\Users\Administrator>config --global user.email "d23361656@gmail.com"
+'config' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Administrator>git config --global user.email "d23361656@gmail.com"
+
+C:\Users\Administrator>cd C:\Users\Administrator\Downloads\git Demo
+
+C:\Users\Administrator\Downloads\git Demo>git init
+Initialized empty Git repository in C:/Users/Administrator/Downloads/git Demo/.git/
+
+C:\Users\Administrator\Downloads\git Demo>git add .
+
+C:\Users\Administrator\Downloads\git Demo>git commit -m "First backup from VM"
+[master (root-commit) 29c2aa3] First backup from VM
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 sample file.txt
+
+C:\Users\Administrator\Downloads\git Demo>git status
+On branch master
+nothing to commit, working tree clean
+
+C:\Users\Administrator\Downloads\git Demo>git remote add origin https://github.com/AnshuJ233/my-vm.git
+
+C:\Users\Administrator\Downloads\git Demo>git push -u origin master
+info: please complete authentication in your browser...
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 228 bytes | 228.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/AnshuJ233/my-vm.git
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+
+C:\Users\Administrator\Downloads\git Demo>

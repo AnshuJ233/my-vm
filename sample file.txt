@@ -40,4 +40,36 @@ To https://github.com/AnshuJ233/my-vm.git
  * [new branch]      master -> master
 branch 'master' set up to track 'origin/master'.
 
-C:\Users\Administrator\Downloads\git Demo>
+C:\Users\Administrator\Downloads\git Demo>git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   sample file.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+C:\Users\Administrator\Downloads\git Demo>git add .
+
+C:\Users\Administrator\Downloads\git Demo>git commit -m "added ."
+[master f98f141] added .
+ 1 file changed, 43 insertions(+)
+
+C:\Users\Administrator\Downloads\git Demo>git status
+On branch master
+Your branch is ahead of 'origin/master' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+
+C:\Users\Administrator\Downloads\git Demo>git push origin master
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 925 bytes | 925.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/AnshuJ233/my-vm.git
+   29c2aa3..f98f141  master -> master
